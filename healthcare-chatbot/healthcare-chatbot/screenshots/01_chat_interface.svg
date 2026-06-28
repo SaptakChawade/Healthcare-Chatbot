@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="580" viewBox="0 0 900 580">
+  <rect width="900" height="580" fill="#0e1117"/>
+  <rect width="220" height="580" fill="#262730"/>
+  <text x="20" y="35" font-family="sans-serif" font-size="13" fill="#ffffff" font-weight="bold">💊 Quick Topics</text>
+  <rect x="15" y="48" width="190" height="30" rx="5" fill="#1e2030"/>
+  <text x="110" y="68" font-family="sans-serif" font-size="12" fill="#ccc" text-anchor="middle">🌡️ Fever</text>
+  <rect x="15" y="84" width="190" height="30" rx="5" fill="#1e2030"/>
+  <text x="110" y="104" font-family="sans-serif" font-size="12" fill="#ccc" text-anchor="middle">🤕 Headache</text>
+  <rect x="15" y="120" width="190" height="30" rx="5" fill="#1e2030"/>
+  <text x="110" y="140" font-family="sans-serif" font-size="12" fill="#ccc" text-anchor="middle">🤧 Cold and Cough</text>
+  <rect x="15" y="156" width="190" height="30" rx="5" fill="#1e2030"/>
+  <text x="110" y="176" font-family="sans-serif" font-size="12" fill="#ccc" text-anchor="middle">🩸 Diabetes</text>
+  <rect x="15" y="192" width="190" height="30" rx="5" fill="#1e2030"/>
+  <text x="110" y="212" font-family="sans-serif" font-size="12" fill="#ccc" text-anchor="middle">🧠 Anxiety</text>
+  <rect x="15" y="228" width="190" height="30" rx="5" fill="#1e2030"/>
+  <text x="110" y="248" font-family="sans-serif" font-size="12" fill="#ccc" text-anchor="middle">🩹 First Aid</text>
+  <rect x="15" y="264" width="190" height="30" rx="5" fill="#1e2030"/>
+  <text x="110" y="284" font-family="sans-serif" font-size="12" fill="#ccc" text-anchor="middle">📏 BMI</text>
+  <line x1="15" y1="310" x2="205" y2="310" stroke="#444" stroke-width="1"/>
+  <rect x="15" y="320" width="190" height="30" rx="5" fill="#3d1a1a"/>
+  <text x="110" y="340" font-family="sans-serif" font-size="12" fill="#ff6b6b" text-anchor="middle">🗑 Clear Chat</text>
+  <rect x="15" y="358" width="190" height="30" rx="5" fill="#1a2e1a"/>
+  <text x="110" y="378" font-family="sans-serif" font-size="12" fill="#66bb6a" text-anchor="middle">💾 Save Conversation</text>
+
+  <!-- Main Content -->
+  <text x="250" y="38" font-family="sans-serif" font-size="20" fill="#ffffff" font-weight="bold">🏥 Healthcare Chatbot</text>
+  <text x="250" y="58" font-family="sans-serif" font-size="12" fill="#a0a0b0">Your AI-powered symptom checker and health assistant</text>
+  <text x="250" y="73" font-family="sans-serif" font-size="10" fill="#666">⚠️ For informational purposes only — not a substitute for professional medical advice.</text>
+  <line x1="240" y1="82" x2="880" y2="82" stroke="#333" stroke-width="1"/>
+
+  <!-- Bot message 1 -->
+  <circle cx="258" cy="110" r="14" fill="#1e3a5f"/>
+  <text x="258" y="115" font-family="sans-serif" font-size="12" fill="#4fc3f7" text-anchor="middle">🤖</text>
+  <rect x="280" y="95" width="500" height="44" rx="8" fill="#1e2030"/>
+  <text x="296" y="114" font-family="sans-serif" font-size="12" fill="#ffffff">Hello! I'm your healthcare assistant.</text>
+  <text x="296" y="130" font-family="sans-serif" font-size="12" fill="#ffffff">Describe your symptoms or ask a health question!</text>
+
+  <!-- User message 1 -->
+  <rect x="460" y="155" width="390" height="30" rx="8" fill="#1e3a5f"/>
+  <text x="478" y="175" font-family="sans-serif" font-size="12" fill="#ffffff">I have been having a fever since morning</text>
+  <circle cx="862" cy="170" r="14" fill="#2e5a8f"/>
+  <text x="862" y="175" font-family="sans-serif" font-size="12" fill="#ffffff" text-anchor="middle">👤</text>
+
+  <!-- Bot message 2 -->
+  <circle cx="258" cy="215" r="14" fill="#1e3a5f"/>
+  <text x="258" y="220" font-family="sans-serif" font-size="12" fill="#4fc3f7" text-anchor="middle">🤖</text>
+  <rect x="280" y="197" width="560" height="72" rx="8" fill="#1e2030"/>
+  <text x="296" y="216" font-family="sans-serif" font-size="12" fill="#ffffff">Fever (above 100.4°F / 38°C) can indicate infection or inflammation.</text>
+  <text x="296" y="234" font-family="sans-serif" font-size="12" fill="#ffffff">Stay hydrated, rest well, and monitor your temperature closely.</text>
+  <text x="296" y="252" font-family="sans-serif" font-size="12" fill="#a0a0b0">Seek medical care if fever exceeds 103°F, lasts more than 3 days,</text>
+  <text x="296" y="263" font-family="sans-serif" font-size="12" fill="#a0a0b0">or is accompanied by severe headache or rash.</text>
+  <text x="296" y="279" font-family="sans-serif" font-size="10" fill="#555">Intent detected: symptom_fever | 10:42:31</text>
+
+  <!-- User message 2 -->
+  <rect x="570" y="290" width="280" height="30" rx="8" fill="#1e3a5f"/>
+  <text x="588" y="310" font-family="sans-serif" font-size="12" fill="#ffffff">I also have chest pain</text>
+  <circle cx="862" cy="305" r="14" fill="#2e5a8f"/>
+  <text x="862" y="310" font-family="sans-serif" font-size="12" fill="#ffffff" text-anchor="middle">👤</text>
+
+  <!-- Emergency Bot Message -->
+  <circle cx="258" cy="355" r="14" fill="#1e3a5f"/>
+  <text x="258" y="360" font-family="sans-serif" font-size="12" fill="#ff4b4b" text-anchor="middle">🚨</text>
+  <rect x="280" y="337" width="560" height="60" rx="8" fill="#3d1a1a" stroke="#ff4b4b" stroke-width="1.5"/>
+  <text x="296" y="358" font-family="sans-serif" font-size="13" fill="#ff6b6b" font-weight="bold">🚨 EMERGENCY DETECTED</text>
+  <text x="296" y="377" font-family="sans-serif" font-size="12" fill="#ffffff">Please call 911 (or your local emergency number) immediately.</text>
+  <text x="296" y="392" font-family="sans-serif" font-size="10" fill="#555">Intent detected: emergency | 10:42:45</text>
+
+  <!-- Chat input -->
+  <rect x="240" y="435" width="630" height="44" rx="8" fill="#1e2030" stroke="#444" stroke-width="1"/>
+  <text x="265" y="462" font-family="sans-serif" font-size="13" fill="#555">Describe your symptoms...</text>
+  <rect x="790" y="441" width="72" height="32" rx="6" fill="#ff4b4b"/>
+  <text x="826" y="462" font-family="sans-serif" font-size="12" fill="#fff" text-anchor="middle">Send ➤</text>
+
+  <text x="250" y="510" font-family="sans-serif" font-size="11" fill="#555">⚠️ This chatbot is for educational purposes only. Always consult a licensed healthcare professional.</text>
+</svg>
